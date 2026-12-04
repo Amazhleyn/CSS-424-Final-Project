@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>AniVerse - Login & Sign Up</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body class="login-page">
+
+    <header class="login-header">
+
+        <div class="container d-flex align-items-center justify-content-end">
+
+            <img src="images/AniVerse Logo.png"
+                 alt="AniVerse Logo"
+                 class="brand-logo">
+
+            <strong>AniVerse</strong>
+
+        </div>
+
+    </header>
+
+    <main class="container login-container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Welcome Section -->
+
+            <section class="col-12 col-lg-6 welcome-section">
+
+                <img src="images/AniVerse Logo.png"
+                     alt="AniVerse Logo"
+                     class="login-logo">
+
+                <h1 class="logo">
+                    Welcome to Ani<span>Verse</span>!
+                </h1>
+
+                <h2>Your Next Adventure Starts Here</h2>
+
+                <p>
+                    Discover your favorite anime, explore manga,
+                    and experience different stories, characters,
+                    and adventures all in one place.
+                </p>
+
+                <p>
+                    Explore, watch, read, and discover something new!
+                </p>
+
+            </section>
+
+            <!-- Login and Sign Up -->
+
+            <section class="col-12 col-lg-6">
+
+                <div class="login-box">
+
+                    <div class="login-tabs">
+
+                        <button type="button"
+                                id="loginTab"
+                                class="login-tab active"
+                                onclick="showLogin()">
+                            Log In
+                        </button>
+
+                        <button type="button"
+                                id="signupTab"
+                                class="login-tab"
+                                onclick="showSignup()">
+                            Sign Up
+                        </button>
+
+                    </div>
+
+                    <h2 id="formTitle">Welcome Back!</h2>
+
+                    <p id="formDescription">
+                        Log in to continue your adventure.
+                    </p>
+
+                    <form id="loginForm">
+
+                        <div id="usernameBox" class="mb-3" hidden>
+
+                            <label for="username">Username</label>
+
+                            <input type="text"
+                                   id="username"
+                                   class="form-control"
+                                   placeholder="Enter a demo username">
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label for="email">Email Address</label>
+
+                            <input type="email"
+                                   id="email"
+                                   class="form-control"
+                                   placeholder="Enter a demo email"
+                                   required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label for="password">Password (Demo)</label>
+
+                            <input type="password"
+                                   id="password"
+                                   class="form-control"
+                                   placeholder="Enter a fictional password"
+                                   autocomplete="off"
+                                   required>
+
+                        </div>
+
+                        <button type="submit"
+                                id="loginButton"
+                                class="btn btn-purple w-100">
+                            Log In
+                        </button>
+
+                    </form>
+
+                    <p class="demo-note">
+                        Class project demonstration only.
+                        Please use fictional account information.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="login-footer text-center py-3">
+
+        <p class="mb-0">
+            Copyright &copy; 2026 AniVerse.
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

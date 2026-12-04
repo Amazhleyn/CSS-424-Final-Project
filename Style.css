@@ -1,0 +1,585 @@
+/*Website Style */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    background-color: #F5F3FA;
+    color: #202033;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1 {
+    font-family: Georgia, serif;
+}
+
+main {
+    flex-grow: 1;
+}
+
+
+/* Header and Logo */
+
+header {
+    background-color: #101827;
+    padding: 20px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #8B5CF6;
+}
+
+.website-logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+
+/* Navigation Bar */
+
+nav.navbar {
+    background-color: #080B14;
+}
+
+.navbar-nav .nav-link {
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #C4B5FD !important;
+}
+
+.logout-button {
+    background: none;
+    border: none;
+}
+
+
+/* Search Bar */
+
+.search-box {
+    position: relative;
+    width: 250px;
+    max-width: 80%;
+}
+
+.search-box i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #C4B5FD;
+}
+
+.search-box input {
+    background-color: #202033;
+    color: white;
+    border: 1px solid #8B5CF6;
+    border-radius: 6px;
+    padding: 10px 10px 10px 35px;
+}
+
+.search-box input::placeholder {
+    color: #C4C4D0;
+}
+
+.search-box input:focus {
+    background-color: #202033;
+    color: white;
+    border-color: #C4B5FD;
+    box-shadow: 0 0 5px #8B5CF6;
+}
+
+#searchMessage {
+    color: #6D28D9;
+    font-weight: bold;
+}
+
+
+/* Purple Buttons */
+
+.btn-purple {
+    background-color: #6D28D9;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.btn-purple:hover {
+    background-color: #5B21B6;
+    color: white;
+}
+
+
+/* Section Titles */
+
+.sectionTitle {
+    font-family: Georgia, serif;
+    color: #101827;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #8B5CF6;
+}
+
+
+/* Anime Cards */
+
+.anime-card {
+    width: 100%;
+    border: 1px solid #D8D2E5;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.anime-card:hover {
+    transform: translateY(-5px);
+}
+
+.anime-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.anime-card .card-title {
+    color: #6D28D9;
+    font-family: Georgia, serif;
+}
+
+.anime-card .card-text {
+    line-height: 1.6;
+}
+
+
+/* Anime Categories Table */
+
+.table {
+    border-color: #8B5CF6;
+}
+
+.table thead th {
+    background-color: #101827;
+    color: white;
+}
+
+.table td {
+    background-color: white;
+}
+
+
+/* Manga Section */
+
+#manga {
+    background-color: #EAE5F5;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+
+/* Anime Videos */
+
+.video-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+#videos h3 {
+    font-family: Georgia, serif;
+    color: #6D28D9;
+    margin-bottom: 10px;
+}
+
+#videos p {
+    line-height: 1.6;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #101827;
+    color: white;
+}
+
+.footer span {
+    color: white;
+    font-size: 22px;
+    margin-left: 15px;
+}
+
+.footer-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+
+/* Featured Anime Slideshow */
+
+.anime-hero {
+    background-color: #080B14;
+    color: white;
+}
+
+.anime-hero .carousel,
+.anime-hero .carousel-inner,
+.anime-hero .carousel-item {
+    min-height: 500px;
+}
+
+.anime-hero-slide {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 55px 7%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.anime-hero-slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(90deg,
+        rgba(5, 7, 12, 0.96) 0%,
+        rgba(5, 7, 12, 0.82) 38%,
+        rgba(5, 7, 12, 0.30) 72%,
+        rgba(5, 7, 12, 0.08) 100%);
+}
+
+.anime-hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(560px, 100%);
+    padding: 28px;
+    border-radius: 14px;
+    background: rgba(7, 10, 18, 0.58);
+    text-align: left;
+    backdrop-filter: blur(2px);
+}
+
+.anime-tag {
+    display: inline-block;
+    color: #C4B5FD;
+    font-size: 0.82rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    margin-bottom: 12px;
+}
+
+.anime-hero-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.anime-genres {
+    color: #D8CCFF;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.anime-hero-content p:not(.anime-genres) {
+    line-height: 1.65;
+    font-size: 1.05rem;
+    margin-bottom: 22px;
+}
+
+.anime-hero .carousel-indicators {
+    justify-content: flex-start;
+    margin-left: 7%;
+    margin-right: 7%;
+    margin-bottom: 22px;
+}
+
+.anime-hero .carousel-indicators [data-bs-target] {
+    width: 32px;
+    height: 5px;
+    border-radius: 5px;
+    border: 0;
+    margin-right: 6px;
+    margin-left: 6px;
+}
+
+.anime-hero .carousel-control-prev,
+.anime-hero .carousel-control-next {
+    width: 6%;
+}
+
+
+/* Login and Sign Up Page */
+
+.login-page {
+    background: linear-gradient(135deg, #080B14, #24143D);
+    color: white;
+    min-height: 100vh;
+}
+
+.login-header {
+    background-color: #080B14;
+    padding: 10px;
+}
+
+.brand-logo {
+    width: 120px;
+    height: auto;
+    margin-right: 8px;
+}
+
+.login-container {
+    display: flex;
+    align-items: center;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.login-container .row {
+    width: 100%;
+    margin: 0;
+}
+
+
+/* Welcome Section */
+
+.welcome-section {
+    text-align: center;
+}
+
+.login-logo {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.welcome-section h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.welcome-section h2 {
+    font-size: 26px;
+    color: #C4B5FD;
+    margin-bottom: 25px;
+}
+
+.welcome-section p {
+    color: #EAE5F5;
+    line-height: 1.7;
+}
+
+
+/* Login Box */
+
+.login-box {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    background-color: #191827;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #403052;
+}
+
+.login-box h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.login-box p {
+    color: #EAE5F5;
+}
+
+.login-box label {
+    display: block;
+    text-align: left;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.login-box input {
+    background-color: #292438;
+    color: white;
+    border: 1px solid #59476D;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.login-box input::placeholder {
+    color: #C4C4D0;
+}
+
+.login-box input:focus {
+    background-color: #292438;
+    color: white;
+    border-color: #C4B5FD;
+    box-shadow: 0 0 5px #8B5CF6;
+}
+
+
+/* Login and Sign Up Tabs */
+
+.login-tabs {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.login-tab {
+    width: 50%;
+    background-color: #292438;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-tab.active {
+    background-color: #6D28D9;
+}
+
+.login-tab:hover {
+    background-color: #5B21B6;
+}
+
+.demo-note {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+.login-footer {
+    background-color: transparent;
+    color: #C4C4D0;
+    font-size: 13px;
+}
+
+
+/* Keyboard Focus */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #A78BFA;
+    outline-offset: 3px;
+}
+
+
+/* Responsive Website */
+
+@media (max-width: 768px) {
+
+    .website-logo {
+        width: 100px;
+    }
+
+    .anime-card img {
+        height: 250px;
+    }
+
+    .sectionTitle {
+        font-size: 23px;
+    }
+
+    .anime-hero .carousel,
+    .anime-hero .carousel-inner,
+    .anime-hero .carousel-item,
+    .anime-hero-slide {
+        min-height: 440px;
+    }
+
+    .anime-hero-slide {
+        padding: 35px 10%;
+    }
+
+    .anime-hero-slide::before {
+        background: rgba(5, 7, 12, 0.68);
+    }
+
+    .anime-hero-content {
+        padding: 22px;
+    }
+
+    .anime-hero-content h2 {
+        font-size: 28px;
+    }
+
+    .anime-hero-content p:not(.anime-genres) {
+        font-size: 1rem;
+    }
+
+    .anime-hero .carousel-control-prev,
+    .anime-hero .carousel-control-next {
+        width: 10%;
+    }
+
+    .anime-hero .carousel-indicators {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .login-container {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .login-logo {
+        width: 180px;
+    }
+
+    .welcome-section h1 {
+        font-size: 30px;
+    }
+
+    .welcome-section h2 {
+        font-size: 22px;
+    }
+
+    .login-box {
+        padding: 20px;
+    }
+
+    .brand-logo {
+        width: 90px;
+    }
+
+    .footer span {
+        margin: 8px;
+    }
+
+}
