@@ -1,0 +1,1 @@
+When you want to see my website, the first thing you need to do is click index.html, which is the main page. You'll need to log in or sign up once you enter; then you'll see the main home screen. Also, logging in or signing up is not actually real; it's just like a demo
